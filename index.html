@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaGlow - Toko Ikan Hias Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-fish-fins"></i> AquaGlow
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#katalog">Katalog</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <div class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count">0</span>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Bawa Keindahan Laut <br>ke Dalam Rumah Anda</h1>
+            <p>Temukan koleksi ikan hias eksotis dan premium dengan kualitas terbaik untuk akuarium impian Anda.</p>
+            <a href="#katalog" class="cta-button">Lihat Koleksi</a>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </header>
+
+    <section id="katalog" class="catalog">
+        <div class="section-title">
+            <h2>Katalog Unggulan Kami</h2>
+            <p>Pilih dari berbagai jenis ikan hias berkualitas kontes.</p>
+        </div>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="air-tawar">Air Tawar</button>
+            <button class="filter-btn" data-filter="predator">Eksotis/Predator</button>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product Cards -->
+            <div class="product-card" data-category="air-tawar">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?q=80&w=600&auto=format&fit=crop" alt="Ikan Cupang">
+                    <div class="badge">Terlaris</div>
+                </div>
+                <div class="product-info">
+                    <h3>Ikan Cupang Halfmoon</h3>
+                    <p class="desc">Warna cerah dengan sirip memukau, cocok untuk pemula.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 150.000</span>
+                        <button class="add-to-cart" onclick="addToCart()"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="air-tawar">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1582276532454-e6b724f727b1?q=80&w=600&auto=format&fit=crop" alt="Ikan Koi">
+                </div>
+                <div class="product-info">
+                    <h3>Koi Kohaku Super</h3>
+                    <p class="desc">Pola merah putih tajam, kualitas impor Jepang.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 1.200.000</span>
+                        <button class="add-to-cart" onclick="addToCart()"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="predator">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be1?q=80&w=600&auto=format&fit=crop" alt="Ikan Arwana">
+                    <div class="badge premium">Premium</div>
+                </div>
+                <div class="product-info">
+                    <h3>Arwana Super Red</h3>
+                    <p class="desc">Ikan eksotis pembawa keberuntungan dengan sisik merah merona.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 5.500.000</span>
+                        <button class="add-to-cart" onclick="addToCart()"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="air-tawar">
+                <div class="img-container">
+                    <img src="https://plus.unsplash.com/premium_photo-1664303487375-9c59f0f90c37?q=80&w=600&auto=format&fit=crop" alt="Ikan Discus">
+                </div>
+                <div class="product-info">
+                    <h3>Discus Red Melon</h3>
+                    <p class="desc">Si raja akuarium dengan warna yang sangat mencolok.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 350.000</span>
+                        <button class="add-to-cart" onclick="addToCart()"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card" data-category="air-tawar">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=600&auto=format&fit=crop" alt="Guppy">
+                </div>
+                <div class="product-info">
+                    <h3>Guppy Blue Grass</h3>
+                    <p class="desc">Corak ekor biru menawan dan mudah dipelihara.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 50.000</span>
+                        <button class="add-to-cart" onclick="addToCart()"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card" data-category="predator">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1533228941571-7b0079632839?q=80&w=600&auto=format&fit=crop" alt="Oscar">
+                </div>
+                <div class="product-info">
+                    <h3>Oscar Tiger</h3>
+                    <p class="desc">Pintar dan gagah, cocok untuk tangki predator Anda.</p>
+                    <div class="price-row">
+                        <span class="price">Rp 120.000</span>
+                        <button class="add-to-cart" onclick="addToCart()"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="banner" class="promo-banner">
+        <div class="promo-content">
+            <h2>Peralatan Akuarium Lengkap</h2>
+            <p>Dapatkan diskon 20% untuk pembelian filter dan lampu LED minggu ini.</p>
+            <button class="outline-btn">Cek Promo</button>
+        </div>
+    </section>
+
+    <footer id="kontak">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3><i class="fa-solid fa-fish-fins"></i> AquaGlow</h3>
+                <p>Toko ikan hias premium dan peralatan akuarium terlengkap di Indonesia. Berkualitas, terpercaya, dan bergaransi hidup sampai tujuan.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Tautan Cepat</h3>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#katalog">Katalog Produk</a></li>
+                    <li><a href="#">Cara Pemesanan</a></li>
+                    <li><a href="#">Garansi Pengiriman</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Hubungi Kami</h3>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-location-dot"></i> Jl. Akuarium No. 123, Jakarta</li>
+                    <li><i class="fa-solid fa-phone"></i> +62 812-3456-7890</li>
+                    <li><i class="fa-solid fa-envelope"></i> halo@aquaglow.id</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AquaGlow Indonesia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
